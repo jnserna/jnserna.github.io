@@ -1,0 +1,3 @@
+# Raw app screenshots contain private data (patient names, finances, health).
+# Only the blurred copies (klarmoney.jpg, hf-coach.jpg, medtrack.jpg) are published.
+images/projects/*_dashboard.*
