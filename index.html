@@ -20,7 +20,7 @@
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="images/ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
-    <title>Home - Juan Serna</title>
+    <title>Juan Serna — CV &amp; Portfolio</title>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -38,27 +38,167 @@
         <nav>
             <ul id="nav-menu">
                 <li><a href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
-                <li><a href="bio.html" data-en="Bio" data-es="Bio">Bio</a></li>
-                <li><a href="blog.html" data-en="Blog" data-es="Blog">Blog</a></li>
-                <li><a href="books.html" data-en="Books" data-es="Libros">Books</a></li>
-                <li><a href="podcasts.html" data-en="Podcasts" data-es="Podcasts">Podcasts</a></li>
-                <li><a href="songs.html" data-en="Songs" data-es="Canciones">Songs</a></li>
-                <li><a href="movies-series.html" data-en="Movies - Series" data-es="Películas - Series">Movies - Series</a></li>
                 <li><a href="quotes.html" data-en="Quotes" data-es="Frases">Quotes</a></li>
+                <li><a href="blog.html" data-en="Blog" data-es="Blog">Blog</a></li>
+                <li><a href="bio.html" data-en="Bio" data-es="Bio">Bio</a></li>
+                <li><a href="books.html" data-en="Books" data-es="Libros">Books</a></li>
+                <li><a href="movies-series.html" data-en="Movies - Shows" data-es="Películas - Series">Movies - Shows</a></li>
+                <li><a href="songs.html" data-en="Songs" data-es="Canciones">Songs</a></li>
+                <li><a href="podcasts.html" data-en="Podcasts" data-es="Podcasts">Podcasts</a></li>
                 <li><a href="now.html" data-en="Now" data-es="Ahora">Now</a></li>
                 <!--<li><a href="resources.html">Resources</a></li>-->
-                <li><a href="cv-contact.html" data-en="CV & Resources" data-es="CV y Recursos">CV & Resources</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Main Content -->
-    <main>
-        <section class="home">
-            <h1>Hola, soy Juan Esteban Serna Vega</h1>
-            <h2>Actively curious about business, tech, politics, economics and Data Science.</h2>
-            <center><img src="images/home-image.jpg" alt="Imagen Principal" width="489" height="555">
-            <i><p>Location: <a href="https://www.google.com/maps/place/LVR-Archaeological+Park+Xanten/@51.6656412,6.4517745,17z/data=!3m1!4b1!4m6!3m5!1s0x47b89d51b5d3f173:0x7213bcb245d6ba10!8m2!3d51.6656412!4d6.4517745!16s%2Fg%2F121g6hkd?entry=ttu" target="_blank">LVR-Archaeological Park Xanten</a></p></i></center>
+    <main class="home-page">
+
+        <!-- Hero -->
+        <section class="hero">
+            <figure class="hero-photo">
+                <img src="images/home-image.jpg" alt="Juan Esteban Serna Vega" width="489" height="555">
+                <figcaption><i><span data-en="Location:" data-es="Lugar:">Location:</span> <a href="https://www.google.com/maps/place/LVR-Archaeological+Park+Xanten/@51.6656412,6.4517745,17z/data=!3m1!4b1!4m6!3m5!1s0x47b89d51b5d3f173:0x7213bcb245d6ba10!8m2!3d51.6656412!4d6.4517745!16s%2Fg%2F121g6hkd?entry=ttu" target="_blank" rel="noopener">LVR-Archaeological Park Xanten</a></i></figcaption>
+            </figure>
+            <div class="hero-text">
+                <h1 data-en="Hi, I'm Juan Esteban Serna Vega" data-es="Hola, soy Juan Esteban Serna Vega">Hi, I'm Juan Esteban Serna Vega</h1>
+                <p class="hero-tagline" data-en="Actively curious about business, tech, politics, economics and Data Science."
+                   data-es="Activamente curioso sobre negocios, tecnología, política, economía y ciencia de datos.">Actively curious about business, tech, politics, economics and Data Science.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="cvs/Juan-Serna-CV.pdf" target="_blank" data-en="Download CV" data-es="Descargar CV">Download CV</a>
+                    <a class="btn btn-ghost" href="mailto:jn.serna@gmail.com" data-en="Email me" data-es="Escríbeme">Email me</a>
+                    <a class="btn btn-link" href="#projects" data-en="See my projects ↓" data-es="Ver mis proyectos ↓">See my projects ↓</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="portfolio" id="projects">
+            <div class="projects-intro">
+                <h2 data-en="Live projects" data-es="Proyectos en producción">Proyectos en producción</h2>
+                <p data-en="Three apps I designed, built and run every day. Each one is deployed and in real use — they hold private data, so you'll land on a login screen."
+                   data-es="Tres aplicaciones que diseñé, construí y uso a diario. Todas están desplegadas y en uso real — manejan datos privados, así que verás una pantalla de inicio de sesión.">Three apps I designed, built and run every day. Each one is deployed and in real use — they hold private data, so you'll land on a login screen.</p>
+            </div>
+
+            <div class="projects">
+
+                <!-- Klarmoney -->
+                <article class="project-card" style="--project-accent: #0b1f52;">
+                    <div class="project-chrome">
+                        <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="chrome-url">klarmoney.com</span>
+                        <span class="project-status" data-ping="https://fintrack-production-aa28.up.railway.app/">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-en="Live" data-es="En línea">Live</span>
+                        </span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-mark" aria-hidden="true">K</span>
+                            <div>
+                                <h3>Klarmoney</h3>
+                                <p class="project-tag" data-en="Personal finance" data-es="Finanzas personales">Personal finance</p>
+                            </div>
+                        </div>
+                        <p class="project-pitch" data-en="My day-to-day companion for keeping personal finances under control."
+                           data-es="Mi compañero del día a día para mantener mis finanzas personales bajo control.">My day-to-day companion for keeping personal finances under control.</p>
+                        <ul class="project-features">
+                            <li data-en="Expense tracking" data-es="Registro de gastos">Expense tracking</li>
+                            <li data-en="Wish lists" data-es="Listas de deseos">Wish lists</li>
+                            <li data-en="Cash-flow forecasting" data-es="Proyección de flujo de caja">Cash-flow forecasting</li>
+                            <li data-en="More money-management tools" data-es="Más herramientas para administrar el dinero">More money-management tools</li>
+                        </ul>
+                        <div class="project-stack">
+                            <span class="stack-label" data-en="Built with" data-es="Construido con">Built with</span>
+                            <ul>
+                                <li>React</li><li>Firebase</li><li>Railway</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project-foot">
+                        <span class="project-access" data-en="🔒 Login required" data-es="🔒 Requiere inicio de sesión">🔒 Login required</span>
+                        <a class="project-cta" href="https://fintrack-production-aa28.up.railway.app/" target="_blank" rel="noopener" data-en="Open app ↗" data-es="Abrir app ↗">Open app ↗</a>
+                    </div>
+                </article>
+
+                <!-- HF Coach (Garmin PWA) -->
+                <article class="project-card" style="--project-accent: #5b6b85;">
+                    <div class="project-chrome">
+                        <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="chrome-url">hf-coach-garmin.com</span>
+                        <span class="project-status" data-ping="https://just-dream-production-bb85.up.railway.app/">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-en="Live" data-es="En línea">Live</span>
+                        </span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-mark" aria-hidden="true">HF</span>
+                            <div>
+                                <h3>HF Coach</h3>
+                                <p class="project-tag" data-en="Health &amp; fitness · PWA" data-es="Salud y deporte · PWA">Health &amp; fitness · PWA</p>
+                            </div>
+                        </div>
+                        <p class="project-pitch" data-en="Customized views of my daily metrics, plus health and performance stats, built on my own Garmin data. And I can interact with AI about all of it."
+                           data-es="Vistas personalizadas de mis métricas diarias, además de estadísticas de salud y rendimiento, construidas sobre mis propios datos de Garmin. Y puedo interactuar con IA sobre todo ello.">Customized views of my daily metrics, plus health and performance stats, built on my own Garmin data. And I can interact with AI about all of it.</p>
+                        <ul class="project-features">
+                            <li data-en="Dedicated page for each sport" data-es="Página dedicada para cada deporte">Dedicated page for each sport</li>
+                            <li data-en="Blood tests and other health records" data-es="Exámenes de sangre y otros datos de salud">Blood tests and other health records</li>
+                            <li data-en="AI recommendations from my data" data-es="Recomendaciones con IA a partir de mis datos">AI recommendations from my data</li>
+                            <li data-en="“Ask the AI” about my training and health" data-es="“Pregúntale a la IA” sobre mi entrenamiento y salud">“Ask the AI” about my training and health</li>
+                        </ul>
+                        <div class="project-stack">
+                            <span class="stack-label" data-en="Built with" data-es="Construido con">Built with</span>
+                            <ul>
+                                <li>Next.js</li><li>Garmin API</li><li>Supabase</li><li>LLMs: Claude, ChatGPT</li><li>Railway</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project-foot">
+                        <span class="project-access" data-en="🔒 Login required" data-es="🔒 Requiere inicio de sesión">🔒 Login required</span>
+                        <a class="project-cta" href="https://just-dream-production-bb85.up.railway.app/" target="_blank" rel="noopener" data-en="Open app ↗" data-es="Abrir app ↗">Open app ↗</a>
+                    </div>
+                </article>
+
+                <!-- MedTrack -->
+                <article class="project-card" style="--project-accent: #2b72b0;">
+                    <div class="project-chrome">
+                        <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="chrome-url">med-track.com</span>
+                        <span class="project-status" data-ping="https://mdpractice-production.up.railway.app/">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-en="Live" data-es="En línea">Live</span>
+                        </span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-mark" aria-hidden="true">M</span>
+                            <div>
+                                <h3>MedTrack</h3>
+                                <p class="project-tag" data-en="Healthcare · for doctors" data-es="Salud · para médicos">Healthcare · for doctors</p>
+                            </div>
+                        </div>
+                        <p class="project-pitch" data-en="A customized private tool that helps doctors keep their patients' information organized."
+                           data-es="Una herramienta privada y personalizada que ayuda a los médicos a mantener organizada la información de sus pacientes.">A customized private tool that helps doctors keep their patients' information organized.</p>
+                        <ul class="project-features">
+                            <li data-en="Patient records in one place" data-es="Historias de pacientes en un solo lugar">Patient records in one place</li>
+                            <li data-en="Patient pipeline management" data-es="Gestión del flujo de pacientes">Patient pipeline management</li>
+                            <li data-en="Task management" data-es="Gestión de tareas">Task management</li>
+                        </ul>
+                        <div class="project-stack">
+                            <span class="stack-label" data-en="Built with" data-es="Construido con">Built with</span>
+                            <ul>
+                                <li>React</li><li>Firebase</li><li>Railway</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project-foot">
+                        <span class="project-access" data-en="🔒 Private — for doctors" data-es="🔒 Privado — para médicos">🔒 Private — for doctors</span>
+                        <a class="project-cta" href="https://mdpractice-production.up.railway.app/" target="_blank" rel="noopener" data-en="Open app ↗" data-es="Abrir app ↗">Open app ↗</a>
+                    </div>
+                </article>
+
+            </div>
         </section>
 
         <!-- Random Quote Widget -->
@@ -70,6 +210,31 @@
                 <a href="quotes.html" class="view-all-link" data-en="View All Quotes" data-es="Ver Todas las Frases">View All Quotes</a>
             </div>
         </div>
+
+        <!-- CV & Contact + Other tools -->
+        <div class="closing">
+            <section class="cv-band" id="cv-contact">
+                <h2 data-en="Like what you see? Let's chat." data-es="¿Te interesa? Conversemos.">Like what you see? Let's chat.</h2>
+                <div class="cv-band-grid">
+                    <div class="cv-band-item">
+                        <h3 data-en="Curriculum vitae" data-es="Hoja de vida">Curriculum vitae</h3>
+                        <a href="cvs/Juan-Serna-CV.pdf" target="_blank">Download CV — English version</a>
+                        <a href="cvs/CV_Juan_Serna_Spanish_Version.pdf" target="_blank">Descargar CV — Versión en Español</a>
+                    </div>
+                    <div class="cv-band-item">
+                        <h3 data-en="Contact" data-es="Contacto">Contact</h3>
+                        <a href="mailto:jn.serna@gmail.com">jn.serna@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/jsernav/" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tools-card" id="tools">
+                <h2 data-en="Other tools" data-es="Otras herramientas">Other tools</h2>
+                <a href="res_annuity_calculator.html">Annuity Calculator</a>
+                <a href="res_interest_rate_converter.html">Interest Rate Converter</a>
+            </section>
+        </div>
     </main>
 
     <!-- Footer -->
@@ -77,16 +242,15 @@
         <nav>
             <ul>
                 <li><a href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
-                <li><a href="bio.html" data-en="Bio" data-es="Bio">Bio</a></li>
-                <li><a href="blog.html" data-en="Blog" data-es="Blog">Blog</a></li>
-                <li><a href="books.html" data-en="Books" data-es="Libros">Books</a></li>
-                <li><a href="podcasts.html" data-en="Podcasts" data-es="Podcasts">Podcasts</a></li>
-                <li><a href="songs.html" data-en="Songs" data-es="Canciones">Songs</a></li>
-                <li><a href="movies-series.html" data-en="Movies - Series" data-es="Películas - Series">Movies - Series</a></li>
                 <li><a href="quotes.html" data-en="Quotes" data-es="Frases">Quotes</a></li>
+                <li><a href="blog.html" data-en="Blog" data-es="Blog">Blog</a></li>
+                <li><a href="bio.html" data-en="Bio" data-es="Bio">Bio</a></li>
+                <li><a href="books.html" data-en="Books" data-es="Libros">Books</a></li>
+                <li><a href="movies-series.html" data-en="Movies - Shows" data-es="Películas - Series">Movies - Shows</a></li>
+                <li><a href="songs.html" data-en="Songs" data-es="Canciones">Songs</a></li>
+                <li><a href="podcasts.html" data-en="Podcasts" data-es="Podcasts">Podcasts</a></li>
                 <li><a href="now.html" data-en="Now" data-es="Ahora">Now</a></li>
                 <!--<li><a href="resources.html">Resources</a></li>-->
-                <li><a href="cv-contact.html" data-en="CV & Portfolio" data-es="CV y Portafolio">CV & Portfolio</a></li>
             </ul>
         </nav>
         
@@ -239,6 +403,15 @@
                 hamburger.classList.remove('active');
                 navMenu.classList.remove('active');
             }
+        });
+        // Live status: ping each project; the dot pulses green when it answers
+        document.querySelectorAll('.project-status[data-ping]').forEach(status => {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), 8000);
+            fetch(status.dataset.ping, { mode: 'no-cors', cache: 'no-store', signal: controller.signal })
+                .then(() => status.classList.add('is-up'))
+                .catch(() => status.classList.add('is-down'))
+                .finally(() => clearTimeout(timer));
         });
     </script>
             <a href="https://www.kaggle.com/juanserna" class="footer__icons" target="_blank"><img src="./images/kaggle.svg" alt="kaggle"></a>
